@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dpdp5rvg3oqyy"]
+
+[ext_resource type="Texture2D" uid="uid://bvt7cjqq6wm5b" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Aluminum_Brushed_BaseColor.png" id="1_owqkv"]
+[ext_resource type="Texture2D" uid="uid://boxsbta1db7c6" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Aluminum_Brushed_AO-Aluminum_Brushed_Roughness-Aluminum_Brushed_Metallic.png" id="2_vkgdp"]
+[ext_resource type="Texture2D" uid="uid://8xs0ga8c4ryk" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Aluminum_Brushed_Normal.png" id="3_swgnn"]
+
+[resource]
+resource_name = "M_Aluminum_Brushed"
+cull_mode = 2
+albedo_texture = ExtResource("1_owqkv")
+metallic = 1.0
+metallic_texture = ExtResource("2_vkgdp")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_vkgdp")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.2
+normal_texture = ExtResource("3_swgnn")
+ao_enabled = true
+ao_texture = ExtResource("2_vkgdp")
+metadata/_gltf_primary_texture_coord = 0

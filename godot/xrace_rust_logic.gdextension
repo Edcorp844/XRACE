@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.8
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 =     "res://../xrace_rust_logic/target/debug/libxrace_rust_logic.so"
+linux.release.x86_64 =   "res://../xrace_rust_logic/target/release/libxrace_rust_logic.so"
+windows.debug.x86_64 =   "res://../xrace_rust_logic/target/debug/xrace_rust_logic.dll"
+windows.release.x86_64 = "res://../xrace_rust_logic/target/release/xrace_rust_logic.dll"
+macos.debug =            "res://../xrace_rust_logic/target/debug/libxrace_rust_logic.dylib"
+macos.release =          "res://../xrace_rust_logic/target/release/libxrace_rust_logic.dylib"
+macos.debug.arm64 =      "res://../xrace_rust_logic/target/debug/libxrace_rust_logic.dylib"
+macos.release.arm64 =    "res://../xrace_rust_logic/target/release/libxrace_rust_logic.dylib"

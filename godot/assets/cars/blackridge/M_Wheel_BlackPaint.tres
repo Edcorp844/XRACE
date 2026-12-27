@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dvm6xwgmadi81"]
+
+[ext_resource type="Texture2D" uid="uid://cofrvuennmmin" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Wheel_BlackPaint_BaseColor.png" id="1_eqwon"]
+[ext_resource type="Texture2D" uid="uid://dkq7qe5v5h2db" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Wheel_BlackPaint_AO-Wheel_BlackPaint_Roughness-Wheel_BlackPaint_Metallic.png" id="2_ik75o"]
+[ext_resource type="Texture2D" uid="uid://cwoqvtibavcxh" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Wheel_BlackPaint_Normal.png" id="3_ad8kb"]
+
+[resource]
+resource_name = "M_Wheel_BlackPaint"
+cull_mode = 2
+albedo_texture = ExtResource("1_eqwon")
+metallic = 1.0
+metallic_texture = ExtResource("2_ik75o")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_ik75o")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("3_ad8kb")
+ao_enabled = true
+ao_texture = ExtResource("2_ik75o")
+metadata/_gltf_primary_texture_coord = 0

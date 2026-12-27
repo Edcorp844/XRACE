@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bhjyc2mqpx038"]
+
+[ext_resource type="Texture2D" uid="uid://cm0skv7d5cplc" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Plastic_Black_BaseColor.png" id="1_46nbv"]
+[ext_resource type="Texture2D" uid="uid://bqym1dxccxlja" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Plastic_Black_AO-Plastic_Black_Roughness.png" id="2_c3w6h"]
+[ext_resource type="Texture2D" uid="uid://b4x3yq08vwiy0" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Plastic_Black_Normal.png" id="3_qamui"]
+
+[resource]
+resource_name = "M_Plastic_Black"
+cull_mode = 2
+albedo_texture = ExtResource("1_46nbv")
+metallic_texture = ExtResource("2_c3w6h")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_c3w6h")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.4
+normal_texture = ExtResource("3_qamui")
+ao_enabled = true
+ao_texture = ExtResource("2_c3w6h")
+uv1_scale = Vector3(2.5, 2.5, 1)
+uv1_offset = Vector3(0, -1.5, 0)
+metadata/_gltf_primary_texture_coord = 0

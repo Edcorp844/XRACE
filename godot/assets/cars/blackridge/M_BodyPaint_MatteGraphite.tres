@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cwg8qc33sm52t"]
+
+[ext_resource type="Texture2D" uid="uid://dledhrkn0l2ea" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Paint_MatteGraphite_BaseColor.png" id="1_yvun8"]
+[ext_resource type="Texture2D" uid="uid://bynr6istso3u1" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Paint_MatteGraphite_AO-Paint_MatteGraphite_Roughness-Paint_MatteGraphite_Metallic.png" id="2_mjt6n"]
+[ext_resource type="Texture2D" uid="uid://cpcwdhcfft5pp" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Paint_MatteGraphite_Normal.png" id="3_x2x4r"]
+
+[resource]
+resource_name = "M_BodyPaint_MatteGraphite"
+cull_mode = 2
+albedo_texture = ExtResource("1_yvun8")
+metallic = 1.0
+metallic_texture = ExtResource("2_mjt6n")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_mjt6n")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("3_x2x4r")
+ao_enabled = true
+ao_texture = ExtResource("2_mjt6n")
+metadata/_gltf_primary_texture_coord = 0

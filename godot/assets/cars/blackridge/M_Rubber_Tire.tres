@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kxuwe6370xre"]
+
+[ext_resource type="Texture2D" uid="uid://ov0ed8lhg6gb" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Rubber_Tire_BaseColor.png" id="1_relax"]
+[ext_resource type="Texture2D" uid="uid://c6elu2hhklr3c" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Rubber_Tire_AO-Rubber_Tire_Roughness.png" id="2_215l7"]
+[ext_resource type="Texture2D" uid="uid://b6cqkbuso1c4u" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Rubber_Tire_Normal.png" id="3_mxxbx"]
+
+[resource]
+resource_name = "M_Rubber_Tire"
+cull_mode = 2
+albedo_texture = ExtResource("1_relax")
+metallic_texture = ExtResource("2_215l7")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_215l7")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.45
+normal_texture = ExtResource("3_mxxbx")
+ao_enabled = true
+ao_texture = ExtResource("2_215l7")
+metadata/_gltf_primary_texture_coord = 0

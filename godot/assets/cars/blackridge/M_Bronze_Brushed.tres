@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dtb8k1aen1p3k"]
+
+[ext_resource type="Texture2D" uid="uid://ceqs0jts4d3w7" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Bronze_Brushed_BaseColor.png" id="1_i5oc7"]
+[ext_resource type="Texture2D" uid="uid://j76mlv2k8c0h" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Bronze_Brushed_AO-Bronze_Brushed_Roughness-Bronze_Brushed_Metallic.png" id="2_tyvhc"]
+[ext_resource type="Texture2D" uid="uid://c5gfv2cty1mv2" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Bronze_Brushed_Normal.png" id="3_hqyvw"]
+
+[resource]
+resource_name = "M_Bronze_Brushed"
+cull_mode = 2
+albedo_texture = ExtResource("1_i5oc7")
+metallic = 1.0
+metallic_texture = ExtResource("2_tyvhc")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_tyvhc")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.25
+normal_texture = ExtResource("3_hqyvw")
+ao_enabled = true
+ao_texture = ExtResource("2_tyvhc")
+metadata/_gltf_primary_texture_coord = 0

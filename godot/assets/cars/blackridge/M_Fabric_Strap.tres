@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bk785paswmglp"]
+
+[ext_resource type="Texture2D" uid="uid://csnjsiridwqut" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Fabric_Strap_BaseColor.png" id="1_ug6lw"]
+[ext_resource type="Texture2D" uid="uid://byy0i6fnbh1lv" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Fabric_Strap_AO-Fabric_Strap_Roughness.png" id="2_j4qtc"]
+[ext_resource type="Texture2D" uid="uid://coirrkbsqfqcd" path="res://assets/cars/blackridge/BLACKRIDGE_S1_Game_Fabric_Strap_Normal.png" id="3_4wx16"]
+
+[resource]
+resource_name = "M_Fabric_Strap"
+cull_mode = 2
+albedo_texture = ExtResource("1_ug6lw")
+metallic_texture = ExtResource("2_j4qtc")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_j4qtc")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.6
+normal_texture = ExtResource("3_4wx16")
+ao_enabled = true
+ao_texture = ExtResource("2_j4qtc")
+metadata/_gltf_primary_texture_coord = 0
