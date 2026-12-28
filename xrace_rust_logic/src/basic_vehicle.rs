@@ -10,6 +10,10 @@ pub struct BasicVehicle {
     steering_input: f32,
     handbrake: bool,
 
+    #[export_group(name = "Focus")]
+    #[export]
+    player_focus: bool,
+
     // Speed
     #[export_group(name = "Speed")]
     #[export]
@@ -160,6 +164,8 @@ impl IVehicleBody3D for BasicVehicle {
             steering_input: 0.0,
             handbrake: false,
 
+            player_focus: false,
+
             maximum_speed: 50.0,
             acceleration: 500.0,
             vehicle_linear_velocity: 0.0,
@@ -207,33 +213,34 @@ impl IVehicleBody3D for BasicVehicle {
             input.get_action_strength("steer_right") - input.get_action_strength("steer_left");
         self.handbrake = input.is_action_pressed("handbrake");
 
-        // Steering
-        let current_steering = self.base().get_steering();
-        let target_steering = -self.steering_input * self.maximum_steering_angle;
-        let new_steering = move_toward(
-            current_steering as f64,
-            target_steering as f64,
-            delta * self.steering_speed as f64,
-        ) as f32;
+        if self.player_focus {
+            // Steering
+            let current_steering = self.base().get_steering();
+            let target_steering = -self.steering_input * self.maximum_steering_angle;
+            let new_steering = move_toward(
+                current_steering as f64,
+                target_steering as f64,
+                delta * self.steering_speed as f64,
+            ) as f32;
 
-        // Engine force
-        self.vehicle_linear_velocity = self.base().get_linear_velocity().length();
-        let speed_factor = 1.0 - (self.vehicle_linear_velocity / self.maximum_speed).min(1.0);
-        let engine_force = self.throttle * self.acceleration * speed_factor;
+            // Engine force
+            self.vehicle_linear_velocity = self.base().get_linear_velocity().length();
+            let speed_factor = 1.0 - (self.vehicle_linear_velocity / self.maximum_speed).min(1.0);
+            let engine_force = self.throttle * self.acceleration * speed_factor;
 
-        let brake = if self.handbrake {
-            self.handbrake_force
-        } else {
-            0.0
-        };
+            let brake = if self.handbrake {
+                self.handbrake_force
+            } else {
+                0.0
+            };
 
-        {
-            let mut base = self.base_mut();
-            base.set_engine_force(engine_force);
-            base.set_steering(new_steering);
-            base.set_brake(brake);
+            {
+                let mut base = self.base_mut();
+                base.set_engine_force(engine_force);
+                base.set_steering(new_steering);
+                base.set_brake(brake);
+            }
         }
-
         self.handle_anti_roll();
     }
 }
